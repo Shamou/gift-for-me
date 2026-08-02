@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سؤال ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    max-width:400px;
+}
+
+img{
+    width:220px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+h1{
+    margin-bottom:25px;
+    color:#e91e63;
+}
+
+button{
+    padding:14px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    margin:10px;
+    transition:.3s;
+}
+
+#yes{
+    background:#4CAF50;
+    color:white;
+}
+
+#yes:hover{
+    transform:scale(1.1);
+}
+
+#no{
+    background:#f44336;
+    color:white;
+    position:absolute;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- غيري اسم الصورة -->
+    <img src="https://media.zid.store/69700348-64c8-4da8-a2cb-3b3b12a78746/63290628-9b42-46a8-8878-a95bd494cba0.png" alt="صورة">
+
+    <h1>عادي تشتري لي دا؟🥺❤️</h1>
+
+    <button id="yes" onclick="goStore()">نعم 😍</button>
+
+</div>
+
+<button id="no">لا 😅</button>
+
+<script>
+
+const noBtn=document.getElementById("no");
+
+function moveButton(){
+    const x=Math.random()*(window.innerWidth-120);
+    const y=Math.random()*(window.innerHeight-60);
+
+    noBtn.style.left=x+"px";
+    noBtn.style.top=y+"px";
+}
+
+noBtn.addEventListener("mouseover",moveButton);
+noBtn.addEventListener("click",moveButton);
+
+function goStore(){
+
+    document.body.innerHTML = "<div style='display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;color:white;font-size:28px;text-align:center;'>🎉 شكراً!<br><br>جاري تحويلك للمتجر...</div>";
+
+    setTimeout(function(){
+
+        window.location.href = "https://balsam-store.com/products/%D9%84%D8%A7%D8%A8%D9%8A%D9%84-%D8%A8%D8%B1%D8%B4-%D8%B3%D9%88%D9%84%D9%88?tw_source=google&tw_adid=&tw_campaign=21969650787&tw_kwdid=&gad_source=1&gad_campaignid=21979940866&gbraid=0AAAAABfMK38sBOWG1VlRzUdfhKUkZhEtN&gclid=CjwKCAjw1bvTBhBbEiwAzbP8LzOQpnLLBp496nj-5thtkgUyBiZpadFImdPFxJc7q9u01ZMsR6lHyhoCtN8QAvD_BwE";
+
+    },1500);
+
+}
+
+
+</script>
+
+</body>
+
+</html>
